@@ -57,6 +57,7 @@ Gateways, proxies, and infrastructure components that help secure API traffic.
 
 - [Kong Gateway](https://konghq.com/) — API gateway with authentication, rate limiting, and security plugins.
 - [NGINX API Gateway](https://www.nginx.com/) — API management and traffic protection platform.
+- [antiRea](https://github.com/dankezo/antiRea) - TypeScript SDK that meters distinct records per authenticated identity and supports application-controlled export budgets.
 - [Apache APISIX](https://apisix.apache.org/) — Cloud-native API gateway with security controls.
 - [Tyk](https://tyk.io/) — Open-source API gateway and management platform.
 - [Apigee](https://cloud.google.com/apigee) — API management platform from Google Cloud.
