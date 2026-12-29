@@ -4,6 +4,14 @@
 
 [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
+> A curated list of tools, frameworks, standards, platforms, research, and learning resources for securing APIs.
+
+APIs power modern applications, cloud services, mobile platforms, and distributed systems. As APIs increasingly become the primary attack surface for organizations, securing them is essential for protecting data, services, users, and infrastructure.
+
+This list is intended for developers, security engineers, AppSec teams, DevSecOps practitioners, architects, platform teams, auditors, and researchers working with API security.
+
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+
 ## Table of Contents
 
 - [API Security Testing](#api-security-testing)
@@ -18,14 +26,6 @@
 - [Related Awesome Lists](#related-awesome-lists)
 - [Contribute](#contribute)
 - [License](#license)
-
-> A curated list of tools, frameworks, standards, platforms, research, and learning resources for securing APIs.
-
-APIs power modern applications, cloud services, mobile platforms, and distributed systems. As APIs increasingly become the primary attack surface for organizations, securing them is essential for protecting data, services, users, and infrastructure.
-
-This list is intended for developers, security engineers, AppSec teams, DevSecOps practitioners, architects, platform teams, auditors, and researchers working with API security.
-
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
 ## API Security Testing
 
