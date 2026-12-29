@@ -1,8 +1,23 @@
-# Awesome API Security [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome API Security
 
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support)
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome)
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+## Table of Contents
+
+- [API Security Testing](#api-security-testing)
+- [API Security Platforms](#api-security-platforms)
+- [API Gateways & Protection](#api-gateways-protection)
+- [Authentication & Authorization](#authentication-authorization)
+- [API Discovery & Inventory](#api-discovery-inventory)
+- [API Security Monitoring](#api-security-monitoring)
+- [API Specifications & Standards](#api-specifications-standards)
+- [Learning Resources](#learning-resources)
+- [Communities](#communities)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of tools, frameworks, standards, platforms, research, and learning resources for securing APIs.
 
@@ -11,19 +26,6 @@ APIs power modern applications, cloud services, mobile platforms, and distribute
 This list is intended for developers, security engineers, AppSec teams, DevSecOps practitioners, architects, platform teams, auditors, and researchers working with API security.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
-
-## Contents
-
-- [API Security Testing](#api-security-testing)
-- [API Security Platforms](#api-security-platforms)
-- [API Gateways & Protection](#api-gateways--protection)
-- [Authentication & Authorization](#authentication--authorization)
-- [API Discovery & Inventory](#api-discovery--inventory)
-- [API Security Monitoring](#api-security-monitoring)
-- [API Specifications & Standards](#api-specifications--standards)
-- [Learning Resources](#learning-resources)
-- [Communities](#communities)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## API Security Testing
 
@@ -153,4 +155,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
