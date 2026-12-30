@@ -2,7 +2,7 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
 
 > A curated list of tools, frameworks, standards, platforms, research, and learning resources for securing APIs.
 
@@ -10,7 +10,7 @@ APIs power modern applications, cloud services, mobile platforms, and distribute
 
 This list is intended for developers, security engineers, AppSec teams, DevSecOps practitioners, architects, platform teams, auditors, and researchers working with API security.
 
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 ## Table of Contents
 
@@ -59,7 +59,7 @@ Gateways, proxies, and infrastructure components that help secure API traffic.
 
 - [Kong Gateway](https://konghq.com/) — API gateway with authentication, rate limiting, and security plugins.
 - [NGINX API Gateway](https://www.nginx.com/) — API management and traffic protection platform.
-- [antiRea](https://github.com/dankezo/antiRea) - TypeScript SDK that meters distinct records per authenticated identity and supports application-controlled export budgets.
+- [antiRea](https://github.com/dankezo/antiRea) — TypeScript SDK that meters distinct records per authenticated identity and supports application-controlled export budgets.
 - [Apache APISIX](https://apisix.apache.org/) — Cloud-native API gateway with security controls.
 - [Tyk](https://tyk.io/) — Open-source API gateway and management platform.
 - [Apigee](https://cloud.google.com/apigee) — API management platform from Google Cloud.
@@ -136,16 +136,16 @@ Communities, organizations, and initiatives focused on API security.
 
 ## Related Awesome Lists
 
-- [Awesome APIs](https://github.com/brandonhimpfen/awesome-apis) — A curated list of high-quality APIs, SDKs, and developer tools.
-- [Awesome Cybersecurity](https://github.com/brandonhimpfen/awesome-cybersecurity) — Cybersecurity frameworks and tools.
-- [Awesome AI Security](https://github.com/brandonhimpfen/awesome-ai-security) — Tools, frameworks, benchmarks, research, and resources focused on securing AI systems.
-- [Awesome Mobile Security](https://github.com/brandonhimpfen/awesome-mobile-security) — Tools, frameworks, and practices for securing mobile applications.
-- [Awesome Privacy](https://github.com/brandonhimpfen/awesome-privacy) — Tools and knowledge to protect digital privacy.
-- [Awesome Threat Intelligence](https://github.com/brandonhimpfen/awesome-threat-intelligence) — Threat detection and analysis resources.
-- [Awesome DevOps](https://github.com/brandonhimpfen/awesome-devops) — A curated list of tools, resources, and best practices in DevOps.
-- [Awesome Cloud](https://github.com/brandonhimpfen/awesome-cloud) — A curated list of cloud platforms, tools, SDKs, infrastructure services, and learning resources.
-- [Awesome Software Architecture](https://github.com/brandonhimpfen/awesome-software-architecture) — Architectural patterns, frameworks, tools, and resources for software systems.
-- [Awesome Web Development](https://github.com/brandonhimpfen/awesome-web-development) — Frameworks, tools, and learning resources for modern web development.
+- [Awesome APIs](https://github.com/awelist/awesome-apis) — A curated list of high-quality APIs, SDKs, and developer tools.
+- [Awesome Cybersecurity](https://github.com/awelist/awesome-cybersecurity) — Cybersecurity frameworks and tools.
+- [Awesome AI Security](https://github.com/awelist/awesome-ai-security) — Tools, frameworks, benchmarks, research, and resources focused on securing AI systems.
+- [Awesome Mobile Security](https://github.com/awelist/awesome-mobile-security) — Tools, frameworks, and practices for securing mobile applications.
+- [Awesome Privacy](https://github.com/awelist/awesome-privacy) — Tools and knowledge to protect digital privacy.
+- [Awesome Threat Intelligence](https://github.com/awelist/awesome-threat-intelligence) — Threat detection and analysis resources.
+- [Awesome DevOps](https://github.com/awelist/awesome-devops) — A curated list of tools, resources, and best practices in DevOps.
+- [Awesome Cloud](https://github.com/awelist/awesome-cloud) — A curated list of cloud platforms, tools, SDKs, infrastructure services, and learning resources.
+- [Awesome Software Architecture](https://github.com/awelist/awesome-software-architecture) — Architectural patterns, frameworks, tools, and resources for software systems.
+- [Awesome Web Development](https://github.com/awelist/awesome-web-development) — Frameworks, tools, and learning resources for modern web development.
 
 ## Contribute
 
